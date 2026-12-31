@@ -120,6 +120,29 @@ A **Jira-inspired project management platform** designed to simplify task planni
 
 ---
 
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ravitharun&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravitharun&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
+</p>
+
+## Total Contributions & Activity
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ravitharun&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ravitharun&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/409ba5/ravitharun" width="100%" alt="GitHub Contributions Calendar" />
+</p>
+
+---
+
 ## Currently Learning
 
 - **Docker & Containerization**
@@ -130,31 +153,6 @@ A **Jira-inspired project management platform** designed to simplify task planni
 
 ---
 
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ravitharun&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravitharun&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
-
-## GitHub Contributions
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ravitharun&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ravitharun&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
-</p>
-
----
-
-<p align="center">
-  <b>Thanks for visiting my profile!</b>
-</p>
-
 ## Let's Connect
 
 I am interested in connecting with developers, recruiters, and engineering teams working on **Java, Backend Development, Full-Stack Engineering, and Software Development**.
@@ -164,4 +162,8 @@ I am interested in connecting with developers, recruiters, and engineering teams
   <a href="https://linkedin.com/in/ravi-tharun">LinkedIn</a> ·
   <a href="https://github.com/ravitharun">GitHub</a> ·
   <a href="mailto:tharunravi672@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <b>Thanks for visiting my profile!</b>
 </p>
