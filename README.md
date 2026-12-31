@@ -130,6 +130,31 @@ A **Jira-inspired project management platform** designed to simplify task planni
 
 ---
 
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ravitharun&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravitharun&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</p>
+
+## GitHub Contributions
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ravitharun&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ravitharun&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
+</p>
+
+---
+
+<p align="center">
+  <b>Thanks for visiting my profile!</b>
+</p>
+
 ## Let's Connect
 
 I am interested in connecting with developers, recruiters, and engineering teams working on **Java, Backend Development, Full-Stack Engineering, and Software Development**.
