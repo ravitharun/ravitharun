@@ -1,209 +1,80 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Ravi%20Tharun&fontSize=45&fontAlignY=35&desc=Frontend%20%7C%20MERN%20Stack%20Developer%20%7C%20Open%20to%20Full%20Stack%20Roles&descAlignY=55" />
-</p>
+# Ravi Tharun
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&center=true&vCenter=true&width=700&lines=Frontend+%26+MERN+Stack+Developer;Building+Scalable+Full-Stack+Applications;React+%7C+Node.js+%7C+Express.js+%7C+MongoDB;Learning+Java+%26+Spring+Boot;Open+to+Frontend+%26+Full-Stack+Developer+Roles" />
-</p>
+**Frontend & MERN Stack Developer** | B.Tech CSE (2026) | Bangalore
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ravitharun&label=Profile%20Views&color=blueviolet&style=flat" />
-</p>
-
-<p align="center">
-  <a href="https://raviprotifilo.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/ravi-tharun">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:tharunravi672@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+[Portfolio](https://raviprotifilo.netlify.app) · [LinkedIn](https://linkedin.com/in/ravi-tharun) · [GitHub](https://github.com/ravitharun) · [Email](mailto:tharunravi672@gmail.com)
 
 ---
 
-# 👋 Hi, I'm Ravi Tharun
+## About Me
 
-## 👨‍💻 About Me
+I build **scalable, responsive and user-friendly web applications** with clean architecture and modern UI/UX.
 
-<img align="right" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
-
-🎓 **B.Tech CSE Graduate (2026)** — Bangalore
-
-💻 Passionate **Frontend & MERN Stack Developer** focused on building scalable, responsive, and user-friendly web applications.
-
-🚀 I enjoy transforming ideas into production-ready applications with clean architecture and modern UI/UX.
-
-### Highlights
-
-- ⚛️ Frontend & MERN Stack Developer
-- 🎨 Passionate about UI/UX Design
-- 💻 Strong foundation in Full Stack Development
-- 📊 Building Data-driven Dashboards
-- ☁️ Learning Java & Spring Boot
-- 🤖 Exploring AI/ML & Data Analytics
-- 🌱 Open Source Contributor
-- 🚀 Open to Frontend, MERN Stack & Full Stack Developer Roles
+**Open to:** Frontend, MERN Stack and Full Stack Developer roles.
 
 ---
 
-# 🧠 Skills & Expertise
+## Experience
 
-- 🚀 Advanced **React.js** and **MERN Stack** architecture
-- ⚙️ Backend development using **Node.js**, **Express.js**, and **REST APIs**
-- 🎨 Responsive and performance-optimized frontend development
-- 📊 Interactive dashboards and analytics applications
-- ⚡ Performance optimization using **Redis Cache**
-- 🐳 Containerization using **Docker**
-- 🔒 Authentication & Authorization using **JWT**
-- 🌐 REST API Integration
-- 📱 Mobile-first and responsive web design
-- 💻 Real-world Full Stack Projects
-- 🌍 Open Source Contributions
-- 🧹 Clean Code & Scalable Project Structure
+<!--
+Fill this in, then delete the two comment lines around it to show it on your profile.
 
----
+### Job Title | Company Name
+*Month Year - Month Year · Location*
 
-# 🚀 Currently Learning
-- ☕ Java & Spring Boot
-- 🐳 Docker & Containerization
-- ⚡ Redis Caching
-- 🤖 AI & Machine Learning Fundamentals
-- ☁️ Deployment & CI/CD
+- Built **[feature]** using **[technology]**, which [result].
+- Improved **[what]** by **[number]**.
+-->
+
+**Project experience:** designed and built full-stack MERN applications with **role-based access**, **real-time collaboration**, **Redis caching** and **REST APIs**.
 
 ---
 
-# 🏗️ Featured Projects
+## Technical Skills
 
-<p align="center">
-  <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="420"/>
-</p>
+| Area | Technologies |
+| --- | --- |
+| **Languages** | JavaScript, TypeScript, HTML, CSS |
+| **Frontend** | React.js, Tailwind CSS, Bootstrap |
+| **Backend** | Node.js, Express.js, REST APIs, Socket.io, JWT |
+| **Databases & Caching** | MongoDB, MySQL, Redis |
+| **Tools & Platforms** | Git, GitHub, Docker, Postman, Firebase, Figma, VS Code |
 
-### 📚 Learning Management System (MERN)
+### Core Strengths
 
-- 🎓 Built a full-stack College Learning Management System using the **MERN Stack**
-- 🔐 Implemented **Role-Based Access Control (RBAC)** for Admin, Instructor, and Student portals
-- 📚 Developed comprehensive course management with study material uploads and subject assignment
-- 👨‍🏫 Created dedicated dashboards for Admins, Instructors, and Students with role-specific features
-- 📊 Built an attendance management system with analytics and **"Mark All Present"** functionality
-- 📝 Developed an advanced leave management workflow with approval and rejection tracking
-- 📧 Integrated **Nodemailer** for automated leave requests, approvals, and notification emails
-- ⚡ Optimized backend performance using **Redis caching** for faster API responses
-- 🔒 Secured the application with JWT authentication, protected routes, and middleware-based authorization
-- 📈 Designed a scalable REST API architecture with clean backend structure
-- 🚀 Preparing real-time notifications, attendance updates, and announcements using **Socket.io**
-- 🎨 Developed a responsive and modern user interface using **React.js** and **Tailwind CSS**
-
-### 📋 Project Management Platform
-
-- 🚀 Built a scalable enterprise-style Project Management System inspired by Jira using the **MERN Stack**
-- 🏢 Developed multi-workspace support with **Scrum**, **Kanban**, and **Calendar** workspaces
-- 👥 Enabled real-time team collaboration using **Socket.io** for instant task updates and notifications
-- 📌 Designed an advanced task management system with priorities, custom statuses, comments, and drag-and-drop functionality
-- 🔐 Implemented secure authentication and protected APIs using **JWT** and middleware-based authorization
-- ⚡ Improved backend performance using **Redis caching** and **API rate limiting**
-- 📊 Developing an analytics dashboard for project progress, productivity, and performance insights
-- 📧 Integrated email invitations and workspace join approval workflows
-- 🎨 Built a responsive dashboard with **Tailwind CSS**, **AG Grid**, and **FullCalendar**
-- 📅 Added calendar and timeline views for efficient project planning and task tracking
-- 🏗️ Designed a scalable REST API architecture following clean backend practices
-- 🔄 Implemented activity logs to track project and task operations
-- ☁️ Configured CI/CD pipelines and preparing Docker-based deployment
-- 🌙 Added dark/light theme support with reusable and modular React components
-- 📈 Built the application with scalability in mind, supporting future migration to microservices
-
-
+- **MERN Stack architecture** and full-stack development
+- **Responsive, mobile-first** and performance-optimised interfaces
+- **Authentication and authorization** with JWT
+- **Data-driven dashboards** and analytics applications
+- **Clean code** and scalable project structure
 
 ---
 
-# 🛠️ Tech Stack
+## Featured Projects
 
-<p align="center">
+### College Learning Management System
+`MongoDB` `Express.js` `React.js` `Node.js` `Redis` `Tailwind CSS`
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,,tailwind,bootstrap,nodejs,express,mongodb,mysql,redis,docker,git,github,vscode,postman,firebase,figma" />
+- **Role-based access control** for Admin, Instructor and Student portals, each with its own dashboard
+- **Course management** with study material uploads and subject assignment
+- **Attendance system** with analytics and "Mark All Present"
+- **Leave workflow** with approval tracking and email notifications via Nodemailer
+- **Security and performance:** JWT-protected routes and Redis caching
+- **In progress:** real-time notifications and announcements with Socket.io
 
-</p>
+### Project Management Platform
+`MERN` `Socket.io` `Redis` `Tailwind CSS` `AG Grid` `FullCalendar`
 
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ravitharun&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravitharun&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=ravitharun&theme=github-dark&hide_border=true"/>
-
-</p>
+- **Jira-inspired platform** with multiple workspaces: Scrum, Kanban and Calendar
+- **Real-time collaboration** with instant task updates and notifications
+- **Task management** with priorities, custom statuses, comments and drag-and-drop
+- **Security and performance:** JWT, Redis caching and API rate limiting
+- **Team features:** email invitations, join approvals and activity logs
+- **Delivery:** CI/CD pipelines, dark/light theme and reusable React components
+- **In progress:** analytics dashboard and Docker-based deployment
 
 ---
 
-# 🏆 GitHub Trophies
+## Currently Learning
 
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ravitharun&theme=algolia&no-frame=true&no-bg=true&margin-w=15"/>
-
-</p>
-
----
-
-# 📊 GitHub Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ravitharun&theme=github-dark"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/ravitharun/ravitharun/output/github-snake-dark.svg"/>
-
-</p>
-
----
-
-# 📫 Connect With Me
-
-<p align="center">
-
-<a href="https://raviprotifilo.netlify.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=vercel"/>
-</a>
-
-<a href="https://linkedin.com/in/ravi-tharun">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:tharunravi672@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://github.com/ravitharun">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
-</p>
+**Java & Spring Boot** · **Docker** · **AI/ML fundamentals** · **Data analytics** · **Deployment & CI/CD**
